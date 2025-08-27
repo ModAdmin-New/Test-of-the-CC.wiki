@@ -1,0 +1,1 @@
+To create a CC we need to login to admin.microsoft.com and click on search and intelligence by navigating to settings
