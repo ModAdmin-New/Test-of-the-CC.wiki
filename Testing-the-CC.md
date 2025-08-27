@@ -1,0 +1,1 @@
+To test the CC responses we need to create a agent first and add the CC as knowledge
